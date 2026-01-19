@@ -1,0 +1,16 @@
+<<EOT
+error
+debug
+err
+1
+1
+2 bananas
+B
+B
+a
+c
+Apple
+banana
+Banana custard 
+
+EOT
